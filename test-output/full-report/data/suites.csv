@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Test the Login process","3643","ValidateLoginTC","Default Suite","2026-04-21","passed","2026-04-21","com.demoBlaze.tests.UI.LoginTest","demoBlaze","com.demoBlaze.tests.UI.LoginTest","ValidateLoginTC"
+"E2E Test Case","6470","ValidateCheckoutWithoutLoginTC","Default Suite","2026-04-21","passed","2026-04-21","com.demoBlaze.tests.UI.CartTest","demoBlaze","com.demoBlaze.tests.UI.CartTest","ValidateCheckoutWithoutLoginTC"
+"Get all Product details","2787","verifyProductsList","Default Suite","2026-04-21","passed","2026-04-21","com.demoBlaze.tests.API.ProductAPITest","demoBlaze","com.demoBlaze.tests.API.ProductAPITest","verifyProductsList"
+"Test the Login process","5791","ValidateLoginTC","Default Suite","2026-04-21","passed","2026-04-21","com.demoBlaze.tests.UI.CartTest","demoBlaze","com.demoBlaze.tests.UI.CartTest","ValidateLoginTC"
+"E2E Test Case","5534","ValidateCheckoutWithLoginTC","Default Suite","2026-04-21","passed","2026-04-21","com.demoBlaze.tests.UI.CartTest","demoBlaze","com.demoBlaze.tests.UI.CartTest","ValidateCheckoutWithLoginTC"
+"Test the registration process","2171","ValidateregisterTC","Default Suite","2026-04-21","passed","2026-04-21","com.demoBlaze.tests.UI.RegisterTest","demoBlaze","com.demoBlaze.tests.UI.RegisterTest","ValidateregisterTC"

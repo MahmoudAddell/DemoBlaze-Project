@@ -1,0 +1,34 @@
+{"register":
+{
+  "name": "automationtesting",
+  "password": "123456"
+},
+  "login": {
+    "name": "automationtesting",
+    "password": "123456" ,
+    "Vname": "Welcome automationtesting"
+  },
+  "pay": {
+  "name":"automationtesting" ,
+  "country":"Egypt" ,
+  "city":"cairo" ,
+  "credit_card":"1234567891234567" ,
+  "month":"08" ,
+  "year":"2030"
+},
+  "product1":
+   {
+  "name": "Samsung galaxy s6",
+  "price": "$360 *includes tax",
+     "priceT": "360",
+  "total": "360"
+   },
+
+  "messages":
+  {
+    "purchaseSuccess": "Thank you for your purchase!"
+  }
+
+
+
+}

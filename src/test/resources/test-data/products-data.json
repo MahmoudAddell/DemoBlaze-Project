@@ -1,0 +1,15 @@
+{
+  "product1":
+   {
+  "name": "Samsung galaxy s6",
+  "price": "$360"
+   },
+
+  "messages":
+  {
+    "addToCartSuccess": "Product added"
+  }
+
+
+
+}

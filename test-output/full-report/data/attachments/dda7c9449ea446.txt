@@ -1,0 +1,93 @@
+[DEBUG]- [21-04-2026 21:45:16] [main] [org.testng.TestNG] - suiteXmlPath: "C:\Users\tech shop\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml"
+[INFO]- [21-04-2026 21:45:17] [main] [com.demoBlaze.listeners.TestNGListeners] - Test execution started.
+[INFO]- [21-04-2026 21:45:17] [main] [com.demoBlaze.FileUtils] - Directory deleted: E:\Demoblaze TAF\demoBlaze\test-output\Logs\logs.log
+[INFO]- [21-04-2026 21:45:17] [main] [com.demoBlaze.listeners.TestNGListeners] - directory Clean finished.
+[INFO]- [21-04-2026 21:45:17] [main] [com.demoBlaze.FileUtils] - Directory created: E:\Demoblaze TAF\demoBlaze\test-output\screenshots
+[INFO]- [21-04-2026 21:45:17] [main] [com.demoBlaze.FileUtils] - Directory created: E:\Demoblaze TAF\demoBlaze\src\test\resources\downloads
+[INFO]- [21-04-2026 21:45:17] [main] [com.demoBlaze.listeners.TestNGListeners] - directory Create finished.
+[INFO]- [21-04-2026 21:45:17] [main] [com.demoBlaze.listeners.TestNGListeners] - properties loaded successfully.
+[INFO]- [21-04-2026 21:45:17] [main] [com.demoBlaze.Utils.report.AllureEnvironmentManager] - Allure environment variables have been set successfully.
+[INFO]- [21-04-2026 21:45:18] [main] [com.demoBlaze.Utils.report.AllureBinaryManager] - Allure binary already exists. Skipping download.
+[INFO]- [21-04-2026 21:45:18] [main] [com.demoBlaze.listeners.TestNGListeners] - Allure environment variables set successfully.
+[INFO]- [21-04-2026 21:45:18] [main] [org.testng.internal.Utils] - [TestNG] Running:
+  C:\Users\tech shop\AppData\Local\JetBrains\IntelliJIdea2026.1\temp-testng-customsuite.xml
+
+[INFO]- [21-04-2026 21:45:19] [main] [com.demoBlaze.drivers.GUIdriver] - Browser type from properties: Edge
+[INFO]- [21-04-2026 21:45:19] [main] [com.demoBlaze.drivers.GUIdriver] - Initializing driver for browser: EDGE
+[INFO]- [21-04-2026 21:45:24] [main] [com.demoBlaze.Utils.actions.BrowserActions] - Navigating to: https://www.demoblaze.com/
+[INFO]- [21-04-2026 21:45:24] [main] [com.demoBlaze.listeners.TestNGListeners] - Starting test: ValidateCheckoutWithoutLoginTC
+[INFO]- [21-04-2026 21:45:24] [main] [com.demoBlaze.Utils.actions.ElementActions] - Clicked on element:  By.xpath: //a[@href="index.html"]
+[DEBUG]- [21-04-2026 21:45:25] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product1']['name']
+[INFO]- [21-04-2026 21:45:26] [main] [com.demoBlaze.Utils.actions.ElementActions] - Clicked on element:  By.xpath: //a[@class="hrefch"][.='Samsung galaxy s6']
+[INFO]- [21-04-2026 21:45:27] [main] [com.demoBlaze.Utils.actions.ElementActions] - Clicked on element:  By.xpath: //a[.='Add to cart']
+[ERROR]- [21-04-2026 21:45:27] [main] [com.demoBlaze.Utils.actions.AlertActions] - Failed to accept alert:  no such alert
+  (Session info: MicrosoftEdge=147.0.3912.72)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [cab145a86acd7e088e38b1e6eef09192, getAlertText {}]
+Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 147.0.3912.72, fedcm:accounts: true, goog:processID: 8724, ms:edgeOptions: {debuggerAddress: localhost:59099}, msedge: {msedgedriverVersion: 147.0.3912.72 (d4380ba2b9dc..., userDataDir: C:\Users\TECHSH~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59099/devtoo..., se:cdpVersion: 147.0.3912.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: ignore, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cab145a86acd7e088e38b1e6eef09192
+[ERROR]- [21-04-2026 21:45:27] [main] [com.demoBlaze.Utils.actions.AlertActions] - Failed to accept alert:  no such alert
+  (Session info: MicrosoftEdge=147.0.3912.72)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [cab145a86acd7e088e38b1e6eef09192, getAlertText {}]
+Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 147.0.3912.72, fedcm:accounts: true, goog:processID: 8724, ms:edgeOptions: {debuggerAddress: localhost:59099}, msedge: {msedgedriverVersion: 147.0.3912.72 (d4380ba2b9dc..., userDataDir: C:\Users\TECHSH~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59099/devtoo..., se:cdpVersion: 147.0.3912.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: ignore, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cab145a86acd7e088e38b1e6eef09192
+[ERROR]- [21-04-2026 21:45:27] [main] [com.demoBlaze.Utils.actions.AlertActions] - Failed to accept alert:  no such alert
+  (Session info: MicrosoftEdge=147.0.3912.72)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [cab145a86acd7e088e38b1e6eef09192, getAlertText {}]
+Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 147.0.3912.72, fedcm:accounts: true, goog:processID: 8724, ms:edgeOptions: {debuggerAddress: localhost:59099}, msedge: {msedgedriverVersion: 147.0.3912.72 (d4380ba2b9dc..., userDataDir: C:\Users\TECHSH~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59099/devtoo..., se:cdpVersion: 147.0.3912.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: ignore, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cab145a86acd7e088e38b1e6eef09192
+[ERROR]- [21-04-2026 21:45:27] [main] [com.demoBlaze.Utils.actions.AlertActions] - Failed to accept alert:  no such alert
+  (Session info: MicrosoftEdge=147.0.3912.72)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [cab145a86acd7e088e38b1e6eef09192, getAlertText {}]
+Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 147.0.3912.72, fedcm:accounts: true, goog:processID: 8724, ms:edgeOptions: {debuggerAddress: localhost:59099}, msedge: {msedgedriverVersion: 147.0.3912.72 (d4380ba2b9dc..., userDataDir: C:\Users\TECHSH~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59099/devtoo..., se:cdpVersion: 147.0.3912.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: ignore, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cab145a86acd7e088e38b1e6eef09192
+[ERROR]- [21-04-2026 21:45:27] [main] [com.demoBlaze.Utils.actions.AlertActions] - Failed to accept alert:  no such alert
+  (Session info: MicrosoftEdge=147.0.3912.72)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [cab145a86acd7e088e38b1e6eef09192, getAlertText {}]
+Capabilities {acceptInsecureCerts: true, browserName: MicrosoftEdge, browserVersion: 147.0.3912.72, fedcm:accounts: true, goog:processID: 8724, ms:edgeOptions: {debuggerAddress: localhost:59099}, msedge: {msedgedriverVersion: 147.0.3912.72 (d4380ba2b9dc..., userDataDir: C:\Users\TECHSH~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59099/devtoo..., se:cdpVersion: 147.0.3912.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: ignore, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cab145a86acd7e088e38b1e6eef09192
+[DEBUG]- [21-04-2026 21:45:27] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product1']['name']
+[DEBUG]- [21-04-2026 21:45:27] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product1']['price']
+[INFO]- [21-04-2026 21:45:27] [main] [com.demoBlaze.Utils.actions.ElementActions] - Got text:  Samsung galaxy s6  from element:  By.tagName: h2
+[INFO]- [21-04-2026 21:45:27] [main] [com.demoBlaze.Utils.actions.ElementActions] - Got text:  $360 *includes tax  from element:  By.tagName: h3
+[INFO]- [21-04-2026 21:45:27] [main] [com.demoBlaze.pages.ProductsPageDetails] - product details : Samsung galaxy s6 , Price$360 *includes tax
+[INFO]- [21-04-2026 21:45:28] [main] [com.demoBlaze.Utils.actions.ElementActions] - Clicked on element:  By.id: cartur
+[DEBUG]- [21-04-2026 21:45:28] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product1']['name']
+[DEBUG]- [21-04-2026 21:45:28] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product1']['priceT']
+[DEBUG]- [21-04-2026 21:45:28] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['product1']['total']
+[INFO]- [21-04-2026 21:45:29] [main] [com.demoBlaze.Utils.actions.ElementActions] - Got text:  Samsung galaxy s6  from element:  By.xpath: //tr[@class='success']/td[.='Samsung galaxy s6']
+[INFO]- [21-04-2026 21:45:29] [main] [com.demoBlaze.Utils.actions.ElementActions] - Got text:  360  from element:  By.xpath: //tr[@class='success']/td[.='Samsung galaxy s6']/following::td
+[INFO]- [21-04-2026 21:45:29] [main] [com.demoBlaze.Utils.actions.ElementActions] - Got text:  360  from element:  By.id: totalp
+[INFO]- [21-04-2026 21:45:29] [main] [com.demoBlaze.pages.CartPage] - Cart Product Details: Name=Samsung galaxy s6, Price=360, Total=360
+[INFO]- [21-04-2026 21:45:29] [main] [com.demoBlaze.Utils.actions.ElementActions] - Clicked on element:  By.xpath: //button[.='Place Order']
+[DEBUG]- [21-04-2026 21:45:29] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['pay']['name']
+[DEBUG]- [21-04-2026 21:45:29] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['pay']['country']
+[DEBUG]- [21-04-2026 21:45:29] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['pay']['city']
+[DEBUG]- [21-04-2026 21:45:29] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['pay']['credit_card']
+[DEBUG]- [21-04-2026 21:45:29] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['pay']['month']
+[DEBUG]- [21-04-2026 21:45:29] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['pay']['year']
+[INFO]- [21-04-2026 21:45:29] [main] [com.demoBlaze.Utils.actions.ElementActions] - Typed text:  automationtesting  into element:  By.id: name
+[INFO]- [21-04-2026 21:45:29] [main] [com.demoBlaze.Utils.actions.ElementActions] - Typed text:  Egypt  into element:  By.id: country
+[INFO]- [21-04-2026 21:45:29] [main] [com.demoBlaze.Utils.actions.ElementActions] - Typed text:  cairo  into element:  By.id: city
+[INFO]- [21-04-2026 21:45:30] [main] [com.demoBlaze.Utils.actions.ElementActions] - Typed text:  1234567891234567  into element:  By.id: card
+[INFO]- [21-04-2026 21:45:30] [main] [com.demoBlaze.Utils.actions.ElementActions] - Typed text:  08  into element:  By.id: month
+[INFO]- [21-04-2026 21:45:30] [main] [com.demoBlaze.Utils.actions.ElementActions] - Typed text:  2030  into element:  By.id: year
+[INFO]- [21-04-2026 21:45:30] [main] [com.demoBlaze.Utils.actions.ElementActions] - Clicked on element:  By.xpath: //button[.='Purchase']
+[DEBUG]- [21-04-2026 21:45:30] [main] [com.jayway.jsonpath.internal.path.CompiledPath] - Evaluating path: $['messages']['purchaseSuccess']
+[INFO]- [21-04-2026 21:45:30] [main] [com.demoBlaze.Utils.actions.ElementActions] - Got text:  Thank you for your purchase!  from element:  By.xpath: //h2[.='Thank you for your purchase!']
+[INFO]- [21-04-2026 21:45:30] [main] [com.demoBlaze.pages.CartPage] - Purchase Message: Thank you for your purchase!
+[INFO]- [21-04-2026 21:45:31] [main] [com.demoBlaze.media.ScreenshotManager] - Screenshot captured: test-output\screenshots\passed_ValidateCheckoutWithoutLoginTC2026-04-21_21-45-31.png
